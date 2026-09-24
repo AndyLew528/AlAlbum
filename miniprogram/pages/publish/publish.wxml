@@ -1,0 +1,32 @@
+<view wx:if="{{blocked}}" class="blocked">只有管理员可以发布</view>
+
+<view wx:else class="page">
+  <view class="photos">
+    <view class="thumb" wx:for="{{photos}}" wx:key="src">
+      <image src="{{item.src}}" mode="aspectFill" />
+      <button class="remove" data-index="{{index}}" catchtap="removePhoto">×</button>
+    </view>
+    <button wx:if="{{photos.length < 9}}" class="picker" bindtap="chooseImages">添加图片</button>
+  </view>
+
+  <view class="field">
+    <text class="label">标题</text>
+    <input value="{{title}}" placeholder="这组作品的名字" placeholder-class="holder" bindinput="onTitle" />
+  </view>
+  <view class="field">
+    <text class="label">镜头</text>
+    <input value="{{lens}}" placeholder="选填，例如 85mm f/1.4" placeholder-class="holder" bindinput="onLens" />
+  </view>
+  <view class="field">
+    <text class="label">说明</text>
+    <textarea
+      value="{{description}}"
+      placeholder="拍摄说明"
+      placeholder-class="holder"
+      maxlength="500"
+      bindinput="onDescription"
+    />
+  </view>
+
+  <button class="submit" disabled="{{saving}}" bindtap="submit">{{saving ? '上传中' : '发布'}}</button>
+</view>

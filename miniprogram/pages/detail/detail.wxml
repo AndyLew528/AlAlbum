@@ -1,0 +1,27 @@
+<view class="page" wx:if="{{work}}">
+  <swiper
+    class="stage"
+    indicator-dots="{{false}}"
+    circular="{{work.images.length > 1}}"
+    bindchange="onSlide"
+  >
+    <swiper-item wx:for="{{work.images}}" wx:key="*this">
+      <image class="photo" src="{{item}}" mode="aspectFit" />
+    </swiper-item>
+  </swiper>
+  <text wx:if="{{work.images.length > 1}}" class="count">{{current}} / {{work.images.length}}</text>
+
+  <view class="copy">
+    <text class="title">{{work.title}}</text>
+    <text wx:if="{{work.lens}}" class="lens">{{work.lens}}</text>
+    <text wx:if="{{dateText}}" class="date">{{dateText}}</text>
+    <text wx:if="{{work.description}}" class="desc">{{work.description}}</text>
+  </view>
+
+  <view wx:if="{{isAdmin}}" class="actions">
+    <button class="ghost" bindtap="editWork">编辑</button>
+    <button class="danger" bindtap="deleteWork">删除</button>
+  </view>
+</view>
+
+<view wx:elif="{{missing}}" class="missing">没有找到这组作品</view>

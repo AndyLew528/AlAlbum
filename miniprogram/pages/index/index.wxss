@@ -1,0 +1,89 @@
+.page {
+  min-height: 100vh;
+  padding: 24rpx 28rpx 80rpx;
+  box-sizing: border-box;
+}
+
+.head {
+  padding: 12rpx 4rpx 28rpx;
+}
+
+.eyebrow {
+  color: #d7b48a;
+  font-size: 22rpx;
+  letter-spacing: 6rpx;
+}
+
+.title-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: 8rpx;
+}
+
+.title {
+  font-size: 56rpx;
+  font-weight: 500;
+  letter-spacing: 4rpx;
+}
+
+.add {
+  height: 64rpx;
+  padding: 0 28rpx;
+  border-radius: 999rpx;
+  background: #f4f0e6;
+  color: #12110f;
+  font-size: 26rpx;
+  line-height: 64rpx;
+}
+
+.setup,
+.empty {
+  margin-top: 24rpx;
+  padding: 28rpx;
+  color: #9a9286;
+  font-size: 26rpx;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  border: 1rpx solid #2a2722;
+}
+
+.setup-tip {
+  display: block;
+  margin-top: 12rpx;
+  color: #d7b48a;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.card {
+  width: 340rpx;
+  margin-bottom: 28rpx;
+}
+
+.cover {
+  width: 340rpx;
+  height: 453rpx;
+  background: #1c1b18;
+}
+
+.meta {
+  padding-top: 14rpx;
+}
+
+.name {
+  display: block;
+  font-size: 28rpx;
+  line-height: 1.4;
+}
+
+.date {
+  display: block;
+  margin-top: 6rpx;
+  color: #9a9286;
+  font-size: 22rpx;
+}
